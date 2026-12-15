@@ -1,0 +1,46 @@
+name: Aggiornamento offerte luce e gas (Portale Offerte ARERA)
+
+on:
+  schedule:
+    # Ogni lunedi' alle 05:20 UTC
+    - cron: '20 5 * * 1'
+  push:
+    branches: [main]
+    paths:
+      - 'aggiorna_energia.py'
+      - '.github/workflows/aggiorna_energia.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aggiorna-energia
+  cancel-in-progress: false
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+      - name: Installa dipendenze
+        run: pip install -r requirements.txt
+      - name: Scarica e aggiorna
+        run: python -u aggiorna_energia.py --max-mesi 40
+      - name: Commit e push
+        if: always()
+        run: |
+          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add dati/
+          if git diff --staged --quiet; then
+            echo "Nessun aggiornamento."
+          else
+            git commit -m "Aggiornamento offerte luce e gas ($(date +'%Y-%m-%d'))"
+            git pull --rebase
+            git push
+          fi
