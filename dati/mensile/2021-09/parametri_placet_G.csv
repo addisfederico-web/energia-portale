@@ -1,0 +1,97 @@
+nome_parametro,valore,descrizione
+cpr,0.000000,Cpr
+grad,0.000000,GRAD
+gs,0.001336,Bonus gas. Per consumi annui <= 200.000 Smc
+iva_f1,0.100000,IVA
+iva_f2,0.100000,IVA
+iva_f3,0.220000,IVA
+iva_f4,0.220000,IVA
+iva_ui,0.220000,IVA
+qt,0.041862,"Trasporto (QT) con PCS 0,03852 GJ/Smc"
+qvd_f_d,62.740000,Quota Vendita al Dettaglio (parte fissa) DOMESTICO
+qvd_f_nd,82.390000,Quota Vendita al Dettaglio (parte fissa) NON DOMESTICO
+qvd_v_d,0.007946,Quota Vendita al Dettaglio DOMESTICO (parte variabile)
+qvd_v_nd,0.007946,Quota Vendita al Dettaglio NON DOMESTICO (parte variabile)
+re,0.024790,Risparmio energetico (RE). Per consumi annui <= 200.000 Smc
+rs,0.001186,Qualità (RS)
+st_a1,-0.010000,"Affidamento distributori gas (ST, VR)"
+st_a2,0.000000,"Affidamento distributori gas (ST, VR)"
+st_a3,0.000000,"Affidamento distributori gas (ST, VR)"
+st_a4,0.000000,"Affidamento distributori gas (ST, VR)"
+st_a5,0.000000,"Affidamento distributori gas (ST, VR)"
+st_a6,0.000000,"Affidamento distributori gas (ST, VR)"
+tau1_cc1_a1,67.890000,Distribuzione (TAU1) contatore classe <G6 ambito NORD-OCCIDENTALE
+tau1_cc1_a2,58.480000,Distribuzione (TAU1) contatore classe <G6 ambito NORD-ORIENTALE
+tau1_cc1_a3,62.850000,Distribuzione (TAU1) contatore classe <G6 ambito CENTRALE
+tau1_cc1_a4,58.770000,Distribuzione (TAU1) contatore classe <G6 ambito SUD-ORIENTALE
+tau1_cc1_a5,75.170000,Distribuzione (TAU1) contatore classe <G6 ambito SUD-OCCIDENTALE
+tau1_cc1_a6,85.100000,Distribuzione (TAU1) contatore classe <G6 ambito MERIDIONALE
+tau1_cc2_a1,473.450000,Distribuzione (TAU1) contatore classe G10 - G40 ambito NORD-OCCIDENTALE
+tau1_cc2_a2,419.220000,Distribuzione (TAU1) contatore classe G10 - G40 ambito NORD-ORIENTALE
+tau1_cc2_a3,423.390000,Distribuzione (TAU1) contatore classe G10 - G40 ambito CENTRALE
+tau1_cc2_a4,403.090000,Distribuzione (TAU1) contatore classe G10 - G40 ambito SUD-ORIENTALE
+tau1_cc2_a5,499.980000,Distribuzione (TAU1) contatore classe G10 - G40 ambito SUD-OCCIDENTALE
+tau1_cc2_a6,542.640000,Distribuzione (TAU1) contatore classe G10 - G40 ambito MERIDIONALE
+tau1_cc3_a1,1063.970000,Distribuzione (TAU1) contatore classe >G6 ambito NORD-OCCIDENTALE
+tau1_cc3_a2,915.220000,Distribuzione (TAU1) contatore classe >G6 ambito NORD-ORIENTALE
+tau1_cc3_a3,962.330000,Distribuzione (TAU1) contatore classe >G6 ambito CENTRALE
+tau1_cc3_a4,908.660000,Distribuzione (TAU1) contatore classe >G6 ambito SUD-ORIENTALE
+tau1_cc3_a5,1196.190000,Distribuzione (TAU1) contatore classe >G6 ambito SUD-OCCIDENTALE
+tau1_cc3_a6,1379.470000,Distribuzione (TAU1) contatore classe >G6 ambito MERIDIONALE
+tau3_f1_a1,0.000000,Misura (TAU3) Scaglione 1 ambito NORD-OCCIDENTALE
+tau3_f1_a2,0.000000,Misura (TAU3) Scaglione 1 ambito NORD-ORIENTALE
+tau3_f1_a3,0.000000,Misura (TAU3) Scaglione 1 ambito CENTRALE
+tau3_f1_a4,0.000000,Misura (TAU3) Scaglione 1 ambito SUD-ORIENTALE
+tau3_f1_a5,0.000000,Misura (TAU3) Scaglione 1 ambito SUD-OCCIDENTALE
+tau3_f1_a6,0.000000,Misura (TAU3) Scaglione 1 ambito MERIDIONALE
+tau3_f2_a1,0.079438,Misura (TAU3) Scaglione 2 ambito NORD-OCCIDENTALE
+tau3_f2_a2,0.060161,Misura (TAU3) Scaglione 2 ambito NORD-ORIENTALE
+tau3_f2_a3,0.083191,Misura (TAU3) Scaglione 2 ambito CENTRALE
+tau3_f2_a4,0.103440,Misura (TAU3) Scaglione 2 ambito SUD-ORIENTALE
+tau3_f2_a5,0.143577,Misura (TAU3) Scaglione 2 ambito SUD-OCCIDENTALE
+tau3_f2_a6,0.194757,Misura (TAU3) Scaglione 2 ambito MERIDIONALE
+tau3_f3_a1,0.072708,Misura (TAU3) Scaglione 3 ambito NORD-OCCIDENTALE
+tau3_f3_a2,0.055064,Misura (TAU3) Scaglione 3 ambito NORD-ORIENTALE
+tau3_f3_a3,0.076143,Misura (TAU3) Scaglione 3 ambito CENTRALE
+tau3_f3_a4,0.094677,Misura (TAU3) Scaglione 3 ambito SUD-ORIENTALE
+tau3_f3_a5,0.131412,Misura (TAU3) Scaglione 3 ambito SUD-OCCIDENTALE
+tau3_f3_a6,0.178256,Misura (TAU3) Scaglione 3 ambito MERIDIONALE
+tau3_f4_a1,0.073014,Misura (TAU3) Scaglione 4 ambito NORD-OCCIDENTALE
+tau3_f4_a2,0.055296,Misura (TAU3) Scaglione 4 ambito NORD-ORIENTALE
+tau3_f4_a3,0.076463,Misura (TAU3) Scaglione 4 ambito CENTRALE
+tau3_f4_a4,0.095075,Misura (TAU3) Scaglione 4 ambito SUD-ORIENTALE
+tau3_f4_a5,0.131965,Misura (TAU3) Scaglione 4 ambito SUD-OCCIDENTALE
+tau3_f4_a6,0.179006,Misura (TAU3) Scaglione 4 ambito MERIDIONALE
+tau3_f5_a1,0.054557,Misura (TAU3) Scaglione 5 ambito NORD-OCCIDENTALE
+tau3_f5_a2,0.041317,Misura (TAU3) Scaglione 5 ambito NORD-ORIENTALE
+tau3_f5_a3,0.057134,Misura (TAU3) Scaglione 5 ambito CENTRALE
+tau3_f5_a4,0.071041,Misura (TAU3) Scaglione 5 ambito SUD-ORIENTALE
+tau3_f5_a5,0.098605,Misura (TAU3) Scaglione 5 ambito SUD-OCCIDENTALE
+tau3_f5_a6,0.133755,Misura (TAU3) Scaglione 5 ambito MERIDIONALE
+tau3_f6_a1,0.027635,Misura (TAU3) Scaglione 6 ambito NORD-OCCIDENTALE
+tau3_f6_a2,0.020929,Misura (TAU3) Scaglione 6 ambito NORD-ORIENTALE
+tau3_f6_a3,0.028941,Misura (TAU3) Scaglione 6 ambito CENTRALE
+tau3_f6_a4,0.035985,Misura (TAU3) Scaglione 6 ambito SUD-ORIENTALE
+tau3_f6_a5,0.049948,Misura (TAU3) Scaglione 6 ambito SUD-OCCIDENTALE
+tau3_f6_a6,0.067752,Misura (TAU3) Scaglione 6 ambito MERIDIONALE
+ug1,0.000339,Perequazione (UG1)
+ug2p_d_f1,0.002200,Compensazione quota commercializzazione (UG2) UG2 Scaglione 1  DOMESTICO
+ug2p_d_f2,0.048400,Compensazione quota commercializzazione (UG2) UG2 Scaglione 2  DOMESTICO
+ug2p_d_f3,0.029500,Compensazione quota commercializzazione (UG2) UG2 Scaglione 3  DOMESTICO
+ug2p_d_f4,0.024300,Compensazione quota commercializzazione (UG2) UG2 Scaglione 4  DOMESTICO
+ug2p_d_f5,0.018000,Compensazione quota commercializzazione (UG2) UG2 Scaglione 5  DOMESTICO
+ug2p_d_f6,0.008800,Compensazione quota commercializzazione (UG2) UG2 Scaglione 6  DOMESTICO
+ug2p_nd_f1,0.002700,Compensazione quota commercializzazione (UG2) UG2 Scaglione 1 NON DOMESTICO
+ug2p_nd_f2,0.047300,Compensazione quota commercializzazione (UG2) UG2 Scaglione 2 NON DOMESTICO
+ug2p_nd_f3,0.028400,Compensazione quota commercializzazione (UG2) UG2 Scaglione 3 NON DOMESTICO
+ug2p_nd_f4,0.023200,Compensazione quota commercializzazione (UG2) UG2 Scaglione 4 NON DOMESTICO
+ug2p_nd_f5,0.016900,Compensazione quota commercializzazione (UG2) UG2 Scaglione 5 NON DOMESTICO
+ug2p_nd_f6,0.007700,Compensazione quota commercializzazione (UG2) UG2 Scaglione 6 NON DOMESTICO
+ug2s,-26.130000,UG2 (UG2'')
+ug3,0.001482,Recupero morosità (UG3)
+vr_a1,0.070000,"Affidamento distributori gas (ST, VR)"
+vr_a2,0.000000,"Affidamento distributori gas (ST, VR)"
+vr_a3,0.000000,"Affidamento distributori gas (ST, VR)"
+vr_a4,0.000000,"Affidamento distributori gas (ST, VR)"
+vr_a5,0.000000,"Affidamento distributori gas (ST, VR)"
+vr_a6,0.000000,"Affidamento distributori gas (ST, VR)"
