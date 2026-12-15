@@ -159,3 +159,251 @@ mese,fornitura,unita,tipo_offerta,offerte,venditori,quota_fissa_mediana_euro_ann
 2021-10,energia elettrica,euro/kWh,prezzo variabile,146,146,86.5,,0.01575,0.217626,0.233376
 2021-10,gas,euro/Smc,prezzo fisso,141,141,85.0,0.4117,,0.944401,
 2021-10,gas,euro/Smc,prezzo variabile,143,143,84.0,,0.105,0.944401,1.049401
+2021-11,energia elettrica,euro/kWh,prezzo fisso,144,144,94.5,0.15214,,0.225953,
+2021-11,energia elettrica,euro/kWh,prezzo variabile,157,157,90.0,,0.016,0.225953,0.241953
+2021-11,gas,euro/Smc,prezzo fisso,146,146,90.0,0.60085,,0.868136,
+2021-11,gas,euro/Smc,prezzo variabile,155,155,88.0,,0.11,0.868136,0.978136
+2021-12,energia elettrica,euro/kWh,prezzo fisso,139,139,95.0,0.18,,0.281242,
+2021-12,energia elettrica,euro/kWh,prezzo variabile,155,154,90.0,,0.018,0.281242,0.299242
+2021-12,gas,euro/Smc,prezzo fisso,144,144,95.5,0.8,,1.21412,
+2021-12,gas,euro/Smc,prezzo variabile,159,159,90.0,,0.1195,1.21412,1.33362
+2022-01,energia elettrica,euro/kWh,prezzo fisso,105,105,96.0,0.216,,0.224501,
+2022-01,energia elettrica,euro/kWh,prezzo variabile,115,114,96.0,,0.019,0.224501,0.243501
+2022-01,gas,euro/Smc,prezzo fisso,107,107,96.0,0.94,,0.927178,
+2022-01,gas,euro/Smc,prezzo variabile,110,110,90.0,,0.15,0.927178,1.077178
+2022-02,energia elettrica,euro/kWh,prezzo fisso,140,140,92.5,0.2995,,0.21169,
+2022-02,energia elettrica,euro/kWh,prezzo variabile,157,156,95.0,,0.018,0.21169,0.22969
+2022-02,gas,euro/Smc,prezzo fisso,143,143,89.0,1.0,,0.882881,
+2022-02,gas,euro/Smc,prezzo variabile,152,152,84.0,,0.11975,0.882881,1.002631
+2022-03,energia elettrica,euro/kWh,prezzo fisso,139,139,90.0,0.318,,0.308069,
+2022-03,energia elettrica,euro/kWh,prezzo variabile,158,158,94.5,,0.0195,0.308069,0.327569
+2022-03,gas,euro/Smc,prezzo fisso,143,143,84.0,1.0,,1.370241,
+2022-03,gas,euro/Smc,prezzo variabile,151,151,84.0,,0.12,1.370241,1.490241
+2022-04,energia elettrica,euro/kWh,prezzo fisso,129,129,90.0,0.39,,0.245975,
+2022-04,energia elettrica,euro/kWh,prezzo variabile,149,149,90.0,,0.019,0.245975,0.264975
+2022-04,gas,euro/Smc,prezzo fisso,128,128,84.0,1.2568,,1.098903,
+2022-04,gas,euro/Smc,prezzo variabile,141,141,85.0,,0.135,1.098903,1.233903
+2022-05,energia elettrica,euro/kWh,prezzo fisso,142,142,95.7,0.39575,,0.230056,
+2022-05,energia elettrica,euro/kWh,prezzo variabile,163,163,96.0,,0.02,0.230056,0.250056
+2022-05,gas,euro/Smc,prezzo fisso,148,148,92.0,1.4,,0.983011,
+2022-05,gas,euro/Smc,prezzo variabile,157,157,94.0,,0.15,0.983011,1.133011
+2022-06,energia elettrica,euro/kWh,prezzo fisso,148,148,98.0,0.4,,0.271311,
+2022-06,energia elettrica,euro/kWh,prezzo variabile,170,170,103.75,,0.0205,0.271311,0.291811
+2022-06,gas,euro/Smc,prezzo fisso,155,155,96.0,1.445,,1.126576,
+2022-06,gas,euro/Smc,prezzo variabile,168,168,97.5,,0.15,1.126576,1.276576
+2022-07,energia elettrica,euro/kWh,prezzo fisso,132,132,108.0,0.40505,,0.441645,
+2022-07,energia elettrica,euro/kWh,prezzo variabile,163,163,100.0,,0.022,0.441645,0.463645
+2022-07,gas,euro/Smc,prezzo fisso,134,134,100.0,1.405,,1.870511,
+2022-07,gas,euro/Smc,prezzo variabile,157,157,100.0,,0.15,1.870511,2.020511
+2022-08,energia elettrica,euro/kWh,prezzo fisso,152,151,120.0,0.45,,0.543154,
+2022-08,energia elettrica,euro/kWh,prezzo variabile,171,171,108.0,,0.025,0.543154,0.568154
+2022-08,gas,euro/Smc,prezzo fisso,151,151,108.0,1.8,,2.488813,
+2022-08,gas,euro/Smc,prezzo variabile,161,161,108.0,,0.183,2.488813,2.671813
+2022-09,energia elettrica,euro/kWh,prezzo fisso,148,148,120.0,0.55,,0.42992,
+2022-09,energia elettrica,euro/kWh,prezzo variabile,173,173,120.0,,0.03,0.42992,0.45992
+2022-09,gas,euro/Smc,prezzo fisso,151,151,120.0,2.5,,1.991105,
+2022-09,gas,euro/Smc,prezzo variabile,164,164,118.0,,0.225,1.991105,2.216105
+2022-10,energia elettrica,euro/kWh,prezzo fisso,137,137,120.0,0.71685,,0.211497,
+2022-10,energia elettrica,euro/kWh,prezzo variabile,180,179,120.0,,0.03,0.211497,0.241497
+2022-10,gas,euro/Smc,prezzo fisso,137,136,120.0,3.0,,0.860683,
+2022-10,gas,euro/Smc,prezzo variabile,167,165,120.0,,0.25,0.860683,1.110683
+2022-11,energia elettrica,euro/kWh,prezzo fisso,145,145,120.0,0.71685,,0.224512,
+2022-11,energia elettrica,euro/kWh,prezzo variabile,194,193,118.5,,0.03,0.224512,0.254512
+2022-11,gas,euro/Smc,prezzo fisso,145,145,120.0,3.03851,,0.989404,
+2022-11,gas,euro/Smc,prezzo variabile,176,176,120.0,,0.28672,0.989404,1.276124
+2022-12,energia elettrica,euro/kWh,prezzo fisso,147,147,120.0,0.71685,,0.294907,
+2022-12,energia elettrica,euro/kWh,prezzo variabile,194,193,120.0,,0.03,0.294907,0.324907
+2022-12,gas,euro/Smc,prezzo fisso,145,145,120.0,3.0,,1.215664,
+2022-12,gas,euro/Smc,prezzo variabile,175,175,120.0,,0.28794,1.215664,1.503604
+2023-01,energia elettrica,euro/kWh,prezzo fisso,137,137,120.0,0.7714,,0.17449,
+2023-01,energia elettrica,euro/kWh,prezzo variabile,163,163,120.0,,0.037,0.17449,0.21149
+2023-01,gas,euro/Smc,prezzo fisso,135,135,120.0,3.3,,0.720646,
+2023-01,gas,euro/Smc,prezzo variabile,151,151,120.0,,0.3,0.720646,1.020646
+2023-02,energia elettrica,euro/kWh,prezzo fisso,135,135,120.0,0.72,,0.161071,
+2023-02,energia elettrica,euro/kWh,prezzo variabile,168,168,120.0,,0.04,0.161071,0.201071
+2023-02,gas,euro/Smc,prezzo fisso,135,135,120.0,3.0,,0.606299,
+2023-02,gas,euro/Smc,prezzo variabile,151,151,120.0,,0.32,0.606299,0.926299
+2023-03,energia elettrica,euro/kWh,prezzo fisso,154,154,120.0,0.7,,0.136384,
+2023-03,energia elettrica,euro/kWh,prezzo variabile,189,189,120.0,,0.045,0.136384,0.181384
+2023-03,gas,euro/Smc,prezzo fisso,144,144,130.0,3.0,,0.498587,
+2023-03,gas,euro/Smc,prezzo variabile,166,166,124.37,,0.3,0.498587,0.798587
+2023-04,energia elettrica,euro/kWh,prezzo fisso,157,157,120.0,0.7,,0.134972,
+2023-04,energia elettrica,euro/kWh,prezzo variabile,190,190,120.0,,0.0518,0.134972,0.186772
+2023-04,gas,euro/Smc,prezzo fisso,151,151,120.0,2.90803,,0.482367,
+2023-04,gas,euro/Smc,prezzo variabile,171,171,120.0,,0.35,0.482367,0.832367
+2023-05,energia elettrica,euro/kWh,prezzo fisso,178,178,142.0,0.6415,,0.105728,
+2023-05,energia elettrica,euro/kWh,prezzo variabile,209,209,131.88,,0.055,0.105728,0.160728
+2023-05,gas,euro/Smc,prezzo fisso,174,174,144.0,2.8315,,0.372084,
+2023-05,gas,euro/Smc,prezzo variabile,198,198,140.0,,0.3325,0.372084,0.704584
+2023-06,energia elettrica,euro/kWh,prezzo fisso,180,180,144.0,0.6175,,0.105341,
+2023-06,energia elettrica,euro/kWh,prezzo variabile,218,218,142.0,,0.055,0.105341,0.160341
+2023-06,gas,euro/Smc,prezzo fisso,179,179,144.0,2.75,,0.359672,
+2023-06,gas,euro/Smc,prezzo variabile,208,208,144.0,,0.345,0.359672,0.704672
+2023-07,energia elettrica,euro/kWh,prezzo fisso,181,181,144.0,0.605,,0.11209,
+2023-07,energia elettrica,euro/kWh,prezzo variabile,210,210,140.0,,0.055,0.11209,0.16709
+2023-07,gas,euro/Smc,prezzo fisso,179,179,144.0,2.5,,0.342021,
+2023-07,gas,euro/Smc,prezzo variabile,199,199,144.0,,0.345,0.342021,0.687021
+2023-08,energia elettrica,euro/kWh,prezzo fisso,185,185,144.0,0.605,,0.111889,
+2023-08,energia elettrica,euro/kWh,prezzo variabile,213,213,144.0,,0.056,0.111889,0.167889
+2023-08,gas,euro/Smc,prezzo fisso,181,181,144.0,2.5,,0.366892,
+2023-08,gas,euro/Smc,prezzo variabile,200,200,144.0,,0.3,0.366892,0.666892
+2023-09,energia elettrica,euro/kWh,prezzo fisso,200,200,144.0,0.605,,0.115697,
+2023-09,energia elettrica,euro/kWh,prezzo variabile,225,225,144.0,,0.0563,0.115697,0.171997
+2023-09,gas,euro/Smc,prezzo fisso,195,195,144.0,2.5,,0.39617,
+2023-09,gas,euro/Smc,prezzo variabile,212,210,144.0,,0.3425,0.39617,0.73867
+2023-10,energia elettrica,euro/kWh,prezzo fisso,196,195,144.0,0.605,,0.134255,
+2023-10,energia elettrica,euro/kWh,prezzo variabile,220,219,144.0,,0.05665,0.134255,0.190905
+2023-10,gas,euro/Smc,prezzo fisso,186,185,144.0,2.495,,0.466744,
+2023-10,gas,euro/Smc,prezzo variabile,241,208,140.0,,0.2835,0.466744,0.750244
+2023-11,energia elettrica,euro/kWh,prezzo fisso,201,200,144.0,0.6,,0.121736,
+2023-11,energia elettrica,euro/kWh,prezzo variabile,231,229,144.0,,0.0585,0.121736,0.180236
+2023-11,gas,euro/Smc,prezzo fisso,200,198,144.0,2.2,,0.454985,
+2023-11,gas,euro/Smc,prezzo variabile,313,241,140.0,,0.25,0.454985,0.704985
+2023-12,energia elettrica,euro/kWh,prezzo fisso,201,201,144.0,0.58922,,0.115461,
+2023-12,energia elettrica,euro/kWh,prezzo variabile,236,235,144.0,,0.0585,0.115461,0.173961
+2023-12,gas,euro/Smc,prezzo fisso,173,173,144.0,2.0,,0.389114,
+2023-12,gas,euro/Smc,prezzo variabile,228,227,144.0,,0.3217,0.389114,0.710814
+2024-01,energia elettrica,euro/kWh,prezzo fisso,141,141,144.0,0.53,,0.099157,
+2024-01,energia elettrica,euro/kWh,prezzo variabile,167,167,144.0,,0.055,0.099157,0.154157
+2024-01,gas,euro/Smc,prezzo fisso,132,132,144.0,2.0,,0.333624,
+2024-01,gas,euro/Smc,prezzo variabile,161,161,144.0,,0.305,0.333624,0.638624
+2024-02,energia elettrica,euro/kWh,prezzo fisso,153,153,144.0,0.51,,0.087626,
+2024-02,energia elettrica,euro/kWh,prezzo variabile,190,190,144.0,,0.0585,0.087626,0.146126
+2024-02,gas,euro/Smc,prezzo fisso,141,141,144.0,1.993,,0.296839,
+2024-02,gas,euro/Smc,prezzo variabile,176,176,144.0,,0.305,0.296839,0.601839
+2024-03,energia elettrica,euro/kWh,prezzo fisso,158,158,144.0,0.528795,,0.088862,
+2024-03,energia elettrica,euro/kWh,prezzo variabile,200,200,144.0,,0.05665,0.088862,0.145512
+2024-03,gas,euro/Smc,prezzo fisso,144,144,144.0,1.99,,0.311332,
+2024-03,gas,euro/Smc,prezzo variabile,185,185,144.0,,0.3,0.311332,0.611332
+2024-04,energia elettrica,euro/kWh,prezzo fisso,151,151,144.0,0.53,,0.086803,
+2024-04,energia elettrica,euro/kWh,prezzo variabile,188,188,144.0,,0.0563,0.086803,0.143103
+2024-04,gas,euro/Smc,prezzo fisso,138,138,144.0,1.99,,0.329532,
+2024-04,gas,euro/Smc,prezzo variabile,168,168,144.0,,0.344,0.329532,0.673532
+2024-05,energia elettrica,euro/kWh,prezzo fisso,165,165,144.0,0.469,,0.094883,
+2024-05,energia elettrica,euro/kWh,prezzo variabile,207,207,144.0,,0.057,0.094883,0.151883
+2024-05,gas,euro/Smc,prezzo fisso,149,149,144.0,1.8,,0.356149,
+2024-05,gas,euro/Smc,prezzo variabile,185,184,144.0,,0.305,0.356149,0.661149
+2024-06,energia elettrica,euro/kWh,prezzo fisso,168,168,144.0,0.4995,,0.10317,
+2024-06,energia elettrica,euro/kWh,prezzo variabile,213,213,144.0,,0.06,0.10317,0.16317
+2024-06,gas,euro/Smc,prezzo fisso,155,155,144.0,1.8,,0.389832,
+2024-06,gas,euro/Smc,prezzo variabile,196,195,144.0,,0.3075,0.389832,0.697332
+2024-07,energia elettrica,euro/kWh,prezzo fisso,152,152,144.0,0.5,,0.11232,
+2024-07,energia elettrica,euro/kWh,prezzo variabile,193,193,144.0,,0.064,0.11232,0.17632
+2024-07,gas,euro/Smc,prezzo fisso,135,135,144.0,1.8,,0.37729,
+2024-07,gas,euro/Smc,prezzo variabile,174,173,144.0,,0.3,0.37729,0.67729
+2024-08,energia elettrica,euro/kWh,prezzo fisso,190,190,144.0,0.42885,,0.128435,
+2024-08,energia elettrica,euro/kWh,prezzo variabile,242,242,144.0,,0.06,0.128435,0.188435
+2024-08,gas,euro/Smc,prezzo fisso,175,175,144.0,1.75,,0.435871,
+2024-08,gas,euro/Smc,prezzo variabile,220,220,144.0,,0.3,0.435871,0.735871
+2024-09,energia elettrica,euro/kWh,prezzo fisso,234,233,144.0,0.41,,0.117126,
+2024-09,energia elettrica,euro/kWh,prezzo variabile,291,290,145.0,,0.06,0.117126,0.177126
+2024-09,gas,euro/Smc,prezzo fisso,216,216,144.0,1.6517,,0.415284,
+2024-09,gas,euro/Smc,prezzo variabile,264,264,150.0,,0.35,0.415284,0.765284
+2024-10,energia elettrica,euro/kWh,prezzo fisso,213,212,150.0,0.45,,0.116688,
+2024-10,energia elettrica,euro/kWh,prezzo variabile,269,267,150.0,,0.065,0.116688,0.181688
+2024-10,gas,euro/Smc,prezzo fisso,198,198,150.0,1.575,,0.43713,
+2024-10,gas,euro/Smc,prezzo variabile,247,246,150.0,,0.35,0.43713,0.78713
+2024-11,energia elettrica,euro/kWh,prezzo fisso,234,233,144.0,0.4,,0.130889,
+2024-11,energia elettrica,euro/kWh,prezzo variabile,290,288,144.0,,0.061865,0.130889,0.192754
+2024-11,gas,euro/Smc,prezzo fisso,216,216,144.0,1.5,,0.48416,
+2024-11,gas,euro/Smc,prezzo variabile,263,263,144.0,,0.31,0.48416,0.79416
+2024-12,energia elettrica,euro/kWh,prezzo fisso,241,240,144.0,0.4,,0.135065,
+2024-12,energia elettrica,euro/kWh,prezzo variabile,297,295,144.0,,0.06,0.135065,0.195065
+2024-12,gas,euro/Smc,prezzo fisso,224,224,144.0,1.5,,0.509467,
+2024-12,gas,euro/Smc,prezzo variabile,271,271,144.0,,0.322,0.509467,0.831467
+2025-01,energia elettrica,euro/kWh,prezzo fisso,173,172,145.32,0.395,,0.143028,
+2025-01,energia elettrica,euro/kWh,prezzo variabile,207,205,144.0,,0.07,0.143028,0.213028
+2025-01,gas,euro/Smc,prezzo fisso,169,168,150.0,1.5,,0.532166,
+2025-01,gas,euro/Smc,prezzo variabile,201,201,144.0,,0.35,0.532166,0.882166
+2025-02,energia elettrica,euro/kWh,prezzo fisso,204,203,144.0,0.385,,0.150361,
+2025-02,energia elettrica,euro/kWh,prezzo variabile,241,240,144.0,,0.065,0.150361,0.215361
+2025-02,gas,euro/Smc,prezzo fisso,197,196,144.0,1.5,,0.567682,
+2025-02,gas,euro/Smc,prezzo variabile,231,231,144.0,,0.34,0.567682,0.907682
+2025-03,energia elettrica,euro/kWh,prezzo fisso,208,208,150.0,0.39495,,0.120548,
+2025-03,energia elettrica,euro/kWh,prezzo variabile,234,234,150.0,,0.07,0.120548,0.190548
+2025-03,gas,euro/Smc,prezzo fisso,199,198,150.0,1.5,,0.457593,
+2025-03,gas,euro/Smc,prezzo variabile,235,235,150.0,,0.35,0.457593,0.807593
+2025-04,energia elettrica,euro/kWh,prezzo fisso,200,200,150.0,0.3875,,0.099854,
+2025-04,energia elettrica,euro/kWh,prezzo variabile,223,223,150.0,,0.07,0.099854,0.169854
+2025-04,gas,euro/Smc,prezzo fisso,189,188,150.0,1.5,,0.40167,
+2025-04,gas,euro/Smc,prezzo variabile,222,222,150.0,,0.35,0.40167,0.75167
+2025-05,energia elettrica,euro/kWh,prezzo fisso,224,224,150.0,0.3875,,0.093576,
+2025-05,energia elettrica,euro/kWh,prezzo variabile,249,249,150.0,,0.066,0.093576,0.159576
+2025-05,gas,euro/Smc,prezzo fisso,214,213,150.0,1.5,,0.403738,
+2025-05,gas,euro/Smc,prezzo variabile,248,248,150.0,,0.35,0.403738,0.753738
+2025-06,energia elettrica,euro/kWh,prezzo fisso,228,228,150.0,0.379825,,0.111783,
+2025-06,energia elettrica,euro/kWh,prezzo variabile,254,254,150.0,,0.066,0.111783,0.177783
+2025-06,gas,euro/Smc,prezzo fisso,219,218,150.0,1.5,,0.422304,
+2025-06,gas,euro/Smc,prezzo variabile,254,254,150.0,,0.35,0.422304,0.772304
+2025-07,energia elettrica,euro/kWh,prezzo fisso,220,220,151.71,0.374825,,0.11313,
+2025-07,energia elettrica,euro/kWh,prezzo variabile,244,244,151.71,,0.065,0.11313,0.17813
+2025-07,gas,euro/Smc,prezzo fisso,209,208,150.0,1.5,,0.394189,
+2025-07,gas,euro/Smc,prezzo variabile,244,243,150.0,,0.35,0.394189,0.744189
+2025-08,energia elettrica,euro/kWh,prezzo fisso,236,236,150.0,0.362,,0.108789,
+2025-08,energia elettrica,euro/kWh,prezzo variabile,261,261,150.0,,0.065,0.108789,0.173789
+2025-08,gas,euro/Smc,prezzo fisso,222,221,150.0,1.5,,0.381955,
+2025-08,gas,euro/Smc,prezzo variabile,260,259,150.0,,0.35,0.381955,0.731955
+2025-09,energia elettrica,euro/kWh,prezzo fisso,236,236,154.21,0.35,,0.109076,
+2025-09,energia elettrica,euro/kWh,prezzo variabile,261,261,154.0,,0.066,0.109076,0.175076
+2025-09,gas,euro/Smc,prezzo fisso,220,219,150.0,1.5,,0.372445,
+2025-09,gas,euro/Smc,prezzo variabile,257,256,150.0,,0.35,0.372445,0.722445
+2025-10,energia elettrica,euro/kWh,prezzo fisso,218,218,155.5,0.362,,0.111043,
+2025-10,energia elettrica,euro/kWh,prezzo variabile,242,242,154.21,,0.065,0.111043,0.176043
+2025-10,gas,euro/Smc,prezzo fisso,205,204,150.0,1.5,,0.353398,
+2025-10,gas,euro/Smc,prezzo variabile,239,238,150.0,,0.3,0.353398,0.653398
+2025-11,energia elettrica,euro/kWh,prezzo fisso,229,229,150.0,0.35,,0.117085,
+2025-11,energia elettrica,euro/kWh,prezzo variabile,257,257,150.0,,0.065,0.117085,0.182085
+2025-11,gas,euro/Smc,prezzo fisso,216,214,150.0,1.5,,0.348095,
+2025-11,gas,euro/Smc,prezzo variabile,252,251,144.0,,0.3,0.348095,0.648095
+2025-12,energia elettrica,euro/kWh,prezzo fisso,226,226,154.21,0.35,,0.11549,
+2025-12,energia elettrica,euro/kWh,prezzo variabile,255,255,153.42,,0.065,0.11549,0.18049
+2025-12,gas,euro/Smc,prezzo fisso,213,212,150.0,1.5,,0.327739,
+2025-12,gas,euro/Smc,prezzo variabile,252,251,150.0,,0.3,0.327739,0.627739
+2026-01,energia elettrica,euro/kWh,prezzo fisso,159,159,156.0,0.35,,0.132665,
+2026-01,energia elettrica,euro/kWh,prezzo variabile,179,179,156.0,,0.06,0.132665,0.192665
+2026-01,gas,euro/Smc,prezzo fisso,154,154,153.82,1.5,,0.403873,
+2026-01,gas,euro/Smc,prezzo variabile,179,179,144.0,,0.3,0.403873,0.703873
+2026-02,energia elettrica,euro/kWh,prezzo fisso,193,193,150.0,0.34,,0.114405,
+2026-02,energia elettrica,euro/kWh,prezzo variabile,220,220,150.0,,0.065,0.114405,0.179405
+2026-02,gas,euro/Smc,prezzo fisso,188,188,150.0,1.4425,,0.373841,
+2026-02,gas,euro/Smc,prezzo variabile,223,221,144.0,,0.3,0.373841,0.673841
+2026-03,energia elettrica,euro/kWh,prezzo fisso,192,192,156.0,0.34,,0.1434,
+2026-03,energia elettrica,euro/kWh,prezzo variabile,221,221,153.42,,0.064,0.1434,0.2074
+2026-03,gas,euro/Smc,prezzo fisso,183,183,150.0,1.45,,0.563775,
+2026-03,gas,euro/Smc,prezzo variabile,219,217,144.0,,0.3,0.563775,0.863775
+2026-04,energia elettrica,euro/kWh,prezzo fisso,165,165,168.0,0.35,,0.119466,
+2026-04,energia elettrica,euro/kWh,prezzo variabile,194,194,160.0,,0.0625,0.119466,0.181966
+2026-04,gas,euro/Smc,prezzo fisso,160,160,156.0,1.5,,0.494467,
+2026-04,gas,euro/Smc,prezzo variabile,198,196,150.0,,0.3,0.494467,0.794467
+2026-05,energia elettrica,euro/kWh,prezzo fisso,214,214,156.0,0.3432,,0.119351,
+2026-05,energia elettrica,euro/kWh,prezzo variabile,248,248,150.0,,0.0625,0.119351,0.181851
+2026-05,gas,euro/Smc,prezzo fisso,204,204,150.0,1.495,,0.504436,
+2026-05,gas,euro/Smc,prezzo variabile,248,246,144.0,,0.3,0.504436,0.804436
+2026-06,energia elettrica,euro/kWh,prezzo fisso,229,229,156.0,0.3432,,0.132505,
+2026-06,energia elettrica,euro/kWh,prezzo variabile,261,261,150.0,,0.06,0.132505,0.192505
+2026-06,gas,euro/Smc,prezzo fisso,219,219,150.0,1.45,,0.504194,
+2026-06,gas,euro/Smc,prezzo variabile,262,260,144.0,,0.3,0.504194,0.804194
+2026-07,energia elettrica,euro/kWh,prezzo fisso,208,208,156.0,0.351,,0.157038,
+2026-07,energia elettrica,euro/kWh,prezzo variabile,235,235,153.42,,0.06,0.157038,0.217038
+2026-07,gas,euro/Smc,prezzo fisso,201,201,156.0,1.5,,0.605276,
+2026-07,gas,euro/Smc,prezzo variabile,236,235,147.5,,0.3,0.605276,0.905276
+2026-08,energia elettrica,euro/kWh,prezzo fisso,234,234,156.0,0.35,,0.179999,
+2026-08,energia elettrica,euro/kWh,prezzo variabile,265,265,150.0,,0.06,0.179999,0.239999
+2026-08,gas,euro/Smc,prezzo fisso,221,221,150.0,1.5,,0.690421,
+2026-08,gas,euro/Smc,prezzo variabile,262,261,144.0,,0.3,0.690421,0.990421
+2026-09,energia elettrica,euro/kWh,prezzo fisso,241,240,156.0,0.35,,0.207542,
+2026-09,energia elettrica,euro/kWh,prezzo variabile,267,266,150.0,,0.06,0.207542,0.267542
+2026-09,gas,euro/Smc,prezzo fisso,230,229,154.71,1.5,,0.844939,
+2026-09,gas,euro/Smc,prezzo variabile,264,262,144.0,,0.3,0.844939,1.144939
+2026-10,energia elettrica,euro/kWh,prezzo fisso,227,226,158.0,0.35,,,
+2026-10,energia elettrica,euro/kWh,prezzo variabile,258,257,153.71,,0.055,,
+2026-10,gas,euro/Smc,prezzo fisso,217,216,156.0,1.5,,,
+2026-10,gas,euro/Smc,prezzo variabile,250,248,144.0,,0.3,,
+2026-11,energia elettrica,euro/kWh,prezzo fisso,226,225,157.0,0.35,,,
+2026-11,energia elettrica,euro/kWh,prezzo variabile,261,260,150.0,,0.055,,
+2026-11,gas,euro/Smc,prezzo fisso,216,215,151.71,1.5,,,
+2026-11,gas,euro/Smc,prezzo variabile,252,250,144.0,,0.3,,
+2026-12,energia elettrica,euro/kWh,prezzo fisso,230,229,160.0,0.35,,,
+2026-12,energia elettrica,euro/kWh,prezzo variabile,266,265,155.0,,0.05475,,
+2026-12,gas,euro/Smc,prezzo fisso,219,218,156.0,1.5,,,
+2026-12,gas,euro/Smc,prezzo variabile,260,258,150.0,,0.3,,

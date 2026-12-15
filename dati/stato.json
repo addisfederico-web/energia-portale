@@ -359,6 +359,864 @@
         "parametri_placet_G.csv"
       ],
       "giorno": "2021-10-01"
+    },
+    "2021-11": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv"
+      ],
+      "giorno": "2021-11-01"
+    },
+    "2021-12": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv"
+      ],
+      "giorno": "2021-12-01"
+    },
+    "2022-01": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2022-01-01"
+    },
+    "2022-02": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2022-02-01"
+    },
+    "2022-03": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2022-03-01"
+    },
+    "2022-04": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2022-04-01"
+    },
+    "2022-05": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2022-05-01"
+    },
+    "2022-06": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2022-06-01"
+    },
+    "2022-07": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2022-07-01"
+    },
+    "2022-08": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2022-08-01"
+    },
+    "2022-09": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2022-09-01"
+    },
+    "2022-10": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2022-10-01"
+    },
+    "2022-11": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2022-11-01"
+    },
+    "2022-12": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2022-12-01"
+    },
+    "2023-01": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2023-01-01"
+    },
+    "2023-02": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2023-02-01"
+    },
+    "2023-03": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2023-03-01"
+    },
+    "2023-04": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2023-04-01"
+    },
+    "2023-05": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2023-05-01"
+    },
+    "2023-06": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2023-06-01"
+    },
+    "2023-07": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2023-07-01"
+    },
+    "2023-08": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2023-08-01"
+    },
+    "2023-09": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2023-09-01"
+    },
+    "2023-10": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2023-10-01"
+    },
+    "2023-11": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2023-11-01"
+    },
+    "2023-12": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2023-12-01"
+    },
+    "2024-01": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2024-01-01"
+    },
+    "2024-02": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2024-02-01"
+    },
+    "2024-03": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2024-03-01"
+    },
+    "2024-04": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2024-04-01"
+    },
+    "2024-05": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2024-05-01"
+    },
+    "2024-06": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2024-06-01"
+    },
+    "2024-07": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2024-07-01"
+    },
+    "2024-08": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2024-08-01"
+    },
+    "2024-09": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2024-09-01"
+    },
+    "2024-10": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2024-10-01"
+    },
+    "2024-11": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2024-11-01"
+    },
+    "2024-12": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2024-12-01"
+    },
+    "2025-01": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2025-01-01"
+    },
+    "2025-02": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2025-02-01"
+    },
+    "2025-03": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2025-03-01"
+    },
+    "2025-04": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2025-04-01"
+    },
+    "2025-05": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2025-05-01"
+    },
+    "2025-06": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2025-06-01"
+    },
+    "2025-07": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2025-07-01"
+    },
+    "2025-08": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2025-08-01"
+    },
+    "2025-09": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2025-09-01"
+    },
+    "2025-10": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2025-10-01"
+    },
+    "2025-11": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2025-11-01"
+    },
+    "2025-12": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2025-12-01"
+    },
+    "2026-01": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2026-01-01"
+    },
+    "2026-02": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2026-02-01"
+    },
+    "2026-03": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2026-03-01"
+    },
+    "2026-04": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2026-04-01"
+    },
+    "2026-05": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2026-05-01"
+    },
+    "2026-06": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2026-06-01"
+    },
+    "2026-07": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2026-07-01"
+    },
+    "2026-08": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2026-08-01"
+    },
+    "2026-09": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2026-09-01"
+    },
+    "2026-10": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2026-10-01"
+    },
+    "2026-11": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2026-11-01"
+    },
+    "2026-12": {
+      "file": [
+        "placet_E.csv.gz",
+        "placet_G.csv.gz",
+        "parametri_placet_E.csv",
+        "parametri_placet_G.csv",
+        "mercato_libero_E.csv.gz",
+        "mercato_libero_G.csv.gz",
+        "mercato_libero_D.csv.gz",
+        "parametri_mercato_libero_E.csv",
+        "parametri_mercato_libero_G.csv"
+      ],
+      "giorno": "2026-12-01"
     }
   },
   "prezzi_storici": {

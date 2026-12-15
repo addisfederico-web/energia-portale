@@ -1,0 +1,96 @@
+nome_parametro,valore,descrizione
+acc_a_h_h,4820.000000,Accisa NON DOMESTICO con fornitura oltre 1.200.000 kWh/mese per consumi superiori a 200.000 kWh/mese
+acc_a_h_l,0.012500,Accisa NON DOMESTICO con fornitura oltre 1.200.000 kWh/mese per consumi fino a 200.000 kWh/mese
+acc_a_l_h,0.007500,Accisa NON DOMESTICO con fornitura fino a 1.200.000 kWh/mese per consumi superiori a 200.000 kWh/mese
+acc_a_l_l,0.012500,Accisa NON DOMESTICO con fornitura fino a 1.200.000 kWh/mese per consumi fino a 200.000 kWh/mese
+acc_c_nr,0.022700,Accisa DOMESTICO NON RESIDENTE
+acc_c_r_h,0.022700,Accisa DOMESTICO RESIDENTE con fornitura oltre 3 kW
+acc_c_r_l,0.022700,Accisa DOMESTICO RESIDENTE con fornitura fino a 3 kW per consumi superiori a 150 kWh/mese
+arim_dnr_f,0.000000,Rimanenti oneri generali (ARIM) DOMESTICO NON RESIDENTE quota fissa
+arim_dnr_v,0.000000,Rimanenti oneri generali (ARIM) DOMESTICO NON RESIDENTE quota energia
+arim_dr,0.000000,Rimanenti oneri generali (ARIM) DOMESTICO RESIDENTE
+arim_nd_b1_c,0.000000,Rimanenti oneri generali (ARIM) NON DOMESTICO BTA1 quota energia
+arim_nd_b1_f,0.000000,Rimanenti oneri generali (ARIM) NON DOMESTICO BTA1 quota fissa
+arim_nd_b1_p,0.000000,Rimanenti oneri generali (ARIM) NON DOMESTICO BTA1 quota potenza
+arim_nd_b2_c,0.000000,Rimanenti oneri generali (ARIM) NON DOMESTICO BTA2 quota energia
+arim_nd_b2_f,0.000000,Rimanenti oneri generali (ARIM) NON DOMESTICO BTA2 quota fissa
+arim_nd_b2_p,0.000000,Rimanenti oneri generali (ARIM) NON DOMESTICO BTA2 quota potenza
+arim_nd_b3_c,0.000000,Rimanenti oneri generali (ARIM) NON DOMESTICO BTA3 quota energia
+arim_nd_b3_f,0.000000,Rimanenti oneri generali (ARIM) NON DOMESTICO BTA3 quota fissa
+arim_nd_b3_p,0.000000,Rimanenti oneri generali (ARIM) NON DOMESTICO BTA3 quota potenza
+arim_nd_b4_c,0.000000,Rimanenti oneri generali (ARIM) NON DOMESTICO BTA4 quota energia
+arim_nd_b4_f,0.000000,Rimanenti oneri generali (ARIM) NON DOMESTICO BTA4 quota fissa
+arim_nd_b4_p,0.000000,Rimanenti oneri generali (ARIM) NON DOMESTICO BTA4 quota potenza
+arim_nd_b5_c,0.000000,Rimanenti oneri generali (ARIM) NON DOMESTICO BTA5 quota energia
+arim_nd_b5_f,0.000000,Rimanenti oneri generali (ARIM) NON DOMESTICO BTA5 quota fissa
+arim_nd_b5_p,0.000000,Rimanenti oneri generali (ARIM) NON DOMESTICO BTA5 quota potenza
+arim_nd_b6_c,0.001872,Rimanenti oneri generali (ARIM) NON DOMESTICO BTA6 quota energia
+arim_nd_b6_f,4.920000,Rimanenti oneri generali (ARIM) NON DOMESTICO BTA6 quota fissa
+arim_nd_b6_p,5.851200,Rimanenti oneri generali (ARIM) NON DOMESTICO BTA6 quota potenza
+asos_dnr_f,0.000000,Oneri generali relativi al sostegno delle energie rinnovabili ed alla cogenerazione CIP 6/92  (ASOS) DOMESTICO NON RESIDENTE quota fissa
+asos_dnr_v,0.000000,Oneri generali relativi al sostegno delle energie rinnovabili ed alla cogenerazione CIP 6/92 (ASOS) DOMESTICO NON RESIDENTE quota variabile
+asos_dr,0.000000,Oneri generali relativi al sostegno delle energie rinnovabili ed alla cogenerazione CIP 6/92 (ASOS) DOMESTICO RESIDENTE
+asos_nd_b1_c,0.000000,Oneri generali relativi al sostegno delle energie rinnovabili ed alla cogenerazione CIP 6/92  (ASOS) NON DOMESTICO BTA1 quota energia
+asos_nd_b1_f,0.000000,Oneri generali relativi al sostegno delle energie rinnovabili ed alla cogenerazione CIP 6/92  (ASOS) NON DOMESTICO BTA1 quota fissa
+asos_nd_b1_p,0.000000,Oneri generali relativi al sostegno delle energie rinnovabili ed alla cogenerazione CIP 6/92  (ASOS) NON DOMESTICO BTA1 quota potenza
+asos_nd_b2_c,0.000000,Oneri generali relativi al sostegno delle energie rinnovabili ed alla cogenerazione CIP 6/92  (ASOS) NON DOMESTICO BTA2 quota energia
+asos_nd_b2_f,0.000000,Oneri generali relativi al sostegno delle energie rinnovabili ed alla cogenerazione CIP 6/92  (ASOS) NON DOMESTICO BTA2 quota fissa
+asos_nd_b2_p,0.000000,Oneri generali relativi al sostegno delle energie rinnovabili ed alla cogenerazione CIP 6/92  (ASOS) NON DOMESTICO BTA2 quota potenza
+asos_nd_b3_c,0.000000,Oneri generali relativi al sostegno delle energie rinnovabili ed alla cogenerazione CIP 6/92  (ASOS) NON DOMESTICO BTA3 quota energia
+asos_nd_b3_f,0.000000,Oneri generali relativi al sostegno delle energie rinnovabili ed alla cogenerazione CIP 6/92  (ASOS) NON DOMESTICO BTA3 quota fissa
+asos_nd_b3_p,0.000000,Oneri generali relativi al sostegno delle energie rinnovabili ed alla cogenerazione CIP 6/92  (ASOS) NON DOMESTICO BTA3 quota potenza
+asos_nd_b4_c,0.000000,Oneri generali relativi al sostegno delle energie rinnovabili ed alla cogenerazione CIP 6/92  (ASOS) NON DOMESTICO BTA4 quota energia
+asos_nd_b4_f,0.000000,Oneri generali relativi al sostegno delle energie rinnovabili ed alla cogenerazione CIP 6/92  (ASOS) NON DOMESTICO BTA4 quota fissa
+asos_nd_b4_p,0.000000,Oneri generali relativi al sostegno delle energie rinnovabili ed alla cogenerazione CIP 6/92  (ASOS) NON DOMESTICO BTA4 quota potenza
+asos_nd_b5_c,0.000000,Oneri generali relativi al sostegno delle energie rinnovabili ed alla cogenerazione CIP 6/92  (ASOS) NON DOMESTICO BTA5 quota energia
+asos_nd_b5_f,0.000000,Oneri generali relativi al sostegno delle energie rinnovabili ed alla cogenerazione CIP 6/92  (ASOS) NON DOMESTICO BTA5 quota fissa
+asos_nd_b5_p,0.000000,Oneri generali relativi al sostegno delle energie rinnovabili ed alla cogenerazione CIP 6/92  (ASOS) NON DOMESTICO BTA5 quota potenza
+asos_nd_b6_c,0.025563,Oneri generali relativi al sostegno delle energie rinnovabili ed alla cogenerazione CIP 6/92  (ASOS) NON DOMESTICO BTA6 quota energia
+asos_nd_b6_f,8.450400,Oneri generali relativi al sostegno delle energie rinnovabili ed alla cogenerazione CIP 6/92  (ASOS) NON DOMESTICO BTA6 quota fissa
+asos_nd_b6_p,10.051200,Oneri generali relativi al sostegno delle energie rinnovabili ed alla cogenerazione CIP 6/92  (ASOS) NON DOMESTICO BTA6 quota potenza
+capprod,0.000000,Valori del corrispettivo unitario a copertura dei costi per la remunerazione della disponibilità  di capacità  produttiva Art.48 Del.111/06
+cpty_mrkt_1,0.010866,Nuovo parametro Capacity Market mese 1
+cpty_mrkt_2,0.010050,Nuovo parametro Capacity Market mese 2
+cpty_mrkt_3,0.003482,Nuovo parametro Capacity Market mese 3
+dis_b1_c,0.000590,Distribuzione (DIS) NON DOMESTICO BTA1 quota energia
+dis_b1_f,4.481800,Distribuzione (DIS) NON DOMESTICO BTA1 quota fissa
+dis_b1_p,28.283200,Distribuzione (DIS) NON DOMESTICO BTA1 quota potenza
+dis_b2_c,0.000590,Distribuzione (DIS) NON DOMESTICO BTA2 quota energia
+dis_b2_f,4.481800,Distribuzione (DIS) NON DOMESTICO BTA2 quota fissa
+dis_b2_p,26.786700,Distribuzione (DIS) NON DOMESTICO BTA2 quota potenza
+dis_b3_c,0.000590,Distribuzione (DIS) NON DOMESTICO BTA3 quota energia
+dis_b3_f,4.481800,Distribuzione (DIS) NON DOMESTICO BTA3 quota fissa
+dis_b3_p,29.779700,Distribuzione (DIS) NON DOMESTICO BTA3 quota potenza
+dis_b4_c,0.000590,Distribuzione (DIS) NON DOMESTICO BTA4 quota energia
+dis_b4_f,4.930000,Distribuzione (DIS) NON DOMESTICO BTA4 quota fissa
+dis_b4_p,29.779700,Distribuzione (DIS) NON DOMESTICO BTA4 quota potenza
+dis_b5_c,0.000590,Distribuzione (DIS) NON DOMESTICO BTA5 quota energia
+dis_b5_f,4.930000,Distribuzione (DIS) NON DOMESTICO BTA5 quota fissa
+dis_b5_p,29.779700,Distribuzione (DIS) NON DOMESTICO BTA5 quota potenza
+dis_b6_c,0.000570,Distribuzione (DIS) NON DOMESTICO BTA6 quota energia
+dis_b6_f,4.481800,Distribuzione (DIS) NON DOMESTICO BTA6 quota fissa
+dis_b6_p,28.283200,Distribuzione (DIS) NON DOMESTICO BTA6 quota potenza
+dispbt_d,-19.233500,Componente di dispacciamento (parte fissa) DOMESTICO
+dispbt_nd,-6.764000,Componente di dispacciamento (parte fissa) NON DOMESTICO
+interr,0.001266,Valori del corrispettivo unitario a copertura dei costi per la remunerazione del servizio di interrompibilità del carico. Art.73 Del.111/06
+iva_a,0.220000,IVA NON DOMESTICO
+iva_c,0.100000,IVA DOMESTICO
+lambda,0.102000,Fattore di correzione per tener conto delle perdite di rete (LAMBDA)
+mis,19.145800,Misura (MIS)
+modeol,0.000517,Corrispettivo a copertura dei costi della modulazione della produzione eolica. Calcolato da Terna. Art.44bis  Del.111/06
+msd,0.009230,Corrispettivo per l'approvvigionamento delle risorse nel mercato per il servizio di dispacciamento. Calcolato da Terna.  Art.44  Del.116/06 (MSD)
+pcv_a,124.706100,Commercializzazione vendita NON DOMESTICO
+pcv_c,65.436400,Commercializzazione vendita DOMESTICO
+rst,0.000573,Reintegro salvaguardia provvisoria (RST)
+rstg,0.000000,Reintegrazione oneri tutele graduali lordo perdite
+sigma1,19.440000,Distribuzione (Sigma1)
+sigma2,20.280000,Trasporto (Sigma2)
+sigma3,0.007780,Misura (Sigma3)
+terna,0.000456,"Valori del corrispettivo unitario a copertura dei costi riconosciuti per il funzionamento di Terna relativi all'attività  di dispacciamento, nonchè dei costi di Terna relativi alle attività funzionali al monitoraggio. Art.46 Del.111/06 (TERNA)"
+tras,0.007780,Trasmissione (TRAS)
+uc3,0.000950,Perequazione (UC3)
+uc6p_d,0.000000,Qualità (UC6 primo) DOMESTICO
+uc6p_nd,0.000000,Qualità (UC6 primo) NON DOMESTICO
+uc6s_d,0.000000,Qualità (UC6 secondo) DOMESTICO
+uc6s_nd,0.000000,Qualità (UC6 secondo) NON DOMESTICO
+uniess,0.002773,Corrispettivo a copertura dei costi delle unità essenziali per la sicurezza del sistema. Art.45  Del.111/06
