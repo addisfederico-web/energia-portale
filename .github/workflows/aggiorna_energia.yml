@@ -30,7 +30,7 @@ jobs:
       - name: Installa dipendenze
         run: pip install -r requirements.txt
       - name: Scarica e aggiorna
-        run: python -u aggiorna_energia.py --max-mesi 40
+        run: python -u aggiorna_energia.py --max-mesi 100
       - name: Commit e push
         if: always()
         run: |
