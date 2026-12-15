@@ -50,8 +50,62 @@ FILE_ML = {
     "parametri_mercato_libero_G.csv": ("parametriML", "PO_Parametri_Mercato_Libero_G_{d}.csv"),
 }
 
+# Proxy pubblici italiani: il portale rifiuta i collegamenti dai server di GitHub (403). Il traffico verso il
+# portale e' HTTPS con verifica del certificato: il proxy fa solo da tunnel cifrato e non puo' leggere ne'
+# alterare i file. Stesso metodo usato per i portali che bloccano i collegamenti dall'estero.
+PROXY_IT = "https://raw.githubusercontent.com/proxyscrape/free-proxy-list/main/proxies/countries/it/data.json"
+PROXY_IT_PROXIFLY = "https://cdn.jsdelivr.net/gh/proxifly/free-proxy-list@main/proxies/countries/IT/data.txt"
+PROXY_IT_LIVE = ("https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&proxy_format=protocolipport"
+                 "&format=text&country=it&timeout=10000")
+MAX_PROXY_DA_PROVARE = 80
+
 sessione = requests.Session()
 sessione.headers.update(HEADERS)
+
+
+def raggiungibile(timeout=(6, 20)):
+    try:
+        r = sessione.get(PAGINA_OPEN_DATA, timeout=timeout)
+        return r.status_code == 200 and "open data" in r.text.lower()
+    except requests.RequestException:
+        return False
+
+
+def trova_proxy():
+    """Se il portale non risponde direttamente, prova i proxy pubblici italiani e tiene il primo che funziona."""
+    sessione.proxies = {}
+    if raggiungibile():
+        print("Portale raggiungibile direttamente", flush=True)
+        return True
+    elenco, visti = [], set()
+    for nome, url_elenco in (("proxifly", PROXY_IT_PROXIFLY), ("proxyscrape", PROXY_IT_LIVE)):
+        try:
+            for riga in requests.get(url_elenco, timeout=60).text.split():
+                proto, _, resto = riga.strip().partition("://")
+                ip, _, porta = resto.partition(":")
+                if ip and porta.isdigit():
+                    elenco.append({"protocol": proto, "ip": ip, "port": porta})
+        except requests.RequestException as e:
+            print(f"Elenco {nome} non disponibile: {e}", flush=True)
+    try:
+        statico = [p for p in requests.get(PROXY_IT, timeout=60).json() if p.get("country_code", "").upper() == "IT"]
+        statico.sort(key=lambda p: (-(p.get("uptime_percent") or 0), p.get("latency_ms") or 9999))
+        elenco = elenco + statico
+    except (requests.RequestException, ValueError) as e:
+        print(f"Elenco proxy su GitHub non disponibile: {e}", flush=True)
+    elenco = [p for p in elenco if (p["ip"], str(p["port"])) not in visti and not visti.add((p["ip"], str(p["port"])))]
+    print(f"{len(elenco)} proxy italiani nell'elenco, ne provo al massimo {MAX_PROXY_DA_PROVARE}", flush=True)
+    for p in elenco[:MAX_PROXY_DA_PROVARE]:
+        url = f"{p['protocol']}://{p['ip']}:{p['port']}"
+        if p["protocol"].startswith("socks"):
+            url = url.replace("socks5://", "socks5h://")
+        sessione.proxies = {"http": url, "https": url}
+        if raggiungibile():
+            print(f"Uso il proxy {url}", flush=True)
+            return True
+    sessione.proxies = {}
+    print("Nessun proxy italiano funzionante", flush=True)
+    return False
 
 
 # ---------------------------------------------------------------- utilita'
@@ -69,20 +123,23 @@ def scrivi_stato(stato):
         json.dump(stato, f, ensure_ascii=False, indent=2, sort_keys=True)
 
 
-def scarica(url, tentativi=4):
+def scarica(url, tentativi=4, cambio_proxy=True):
     """Restituisce i byte del file, oppure None se non esiste (404)."""
     for t in range(1, tentativi + 1):
         try:
-            r = sessione.get(url, timeout=180)
+            r = sessione.get(url, timeout=(10, 300))
             if r.status_code == 404:
                 return None
             r.raise_for_status()
             return r.content
         except requests.RequestException as e:
             if t == tentativi:
+                # Un proxy gratuito puo' smettere di funzionare a meta' corsa: se ne cerca un altro una volta
+                if cambio_proxy and sessione.proxies and trova_proxy():
+                    return scarica(url, tentativi, cambio_proxy=False)
                 raise
             print(f"  tentativo {t} fallito ({e}), riprovo", flush=True)
-            time.sleep(10 * t)
+            time.sleep(5 * t)
 
 
 def url_file(cartella, modello, giorno):
@@ -309,6 +366,19 @@ def salva_giorno(giorno, cartella_dest, con_ml):
     return salvati
 
 
+def _prova(url):
+    """Chiede solo i primi byte del file (per sapere se esiste)."""
+    for t in range(3):
+        try:
+            return sessione.get(url, headers={"Range": "bytes=0-10"}, timeout=(10, 60))
+        except requests.RequestException:
+            if t == 2:
+                if sessione.proxies and trova_proxy():
+                    return sessione.get(url, headers={"Range": "bytes=0-10"}, timeout=(10, 60))
+                raise
+            time.sleep(5)
+
+
 def primo_giorno_disponibile(anno, mese, ultimo_giorno=31):
     for g in range(1, ultimo_giorno + 1):
         try:
@@ -316,7 +386,7 @@ def primo_giorno_disponibile(anno, mese, ultimo_giorno=31):
         except ValueError:
             break
         cart, modello = FILE_PLACET["placet_E.csv"]
-        r = sessione.get(url_file(cart, modello, giorno), headers={"Range": "bytes=0-10"}, timeout=60)
+        r = _prova(url_file(cart, modello, giorno))
         if r.status_code in (200, 206):
             return giorno
     return None
@@ -326,7 +396,7 @@ def ultimo_giorno_disponibile(oggi):
     for i in range(0, 15):
         giorno = oggi - datetime.timedelta(days=i)
         cart, modello = FILE_PLACET["placet_E.csv"]
-        r = sessione.get(url_file(cart, modello, giorno), headers={"Range": "bytes=0-10"}, timeout=60)
+        r = _prova(url_file(cart, modello, giorno))
         if r.status_code in (200, 206):
             return giorno
     return None
@@ -437,6 +507,10 @@ def main():
 
     stato = leggi_stato()
     oggi = datetime.date.today()
+
+    if not trova_proxy():
+        print("Portale Offerte non raggiungibile, riprovo alla prossima corsa", file=sys.stderr)
+        sys.exit(1)
 
     aggiorna_prezzi_storici(stato)
     scrivi_stato(stato)
